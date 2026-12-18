@@ -1,0 +1,14 @@
+# Member 4: Automation & Certificate Management dependencies
+# Install alongside (without modifying) the existing requirements.txt:
+#   pip install -r requirements-automation.txt
+
+APScheduler>=3.10.4,<4.0
+reportlab>=4.1.0
+qrcode[pil]>=7.4.2
+Pillow>=10.0.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+python-docx>=1.1.0
+python-dotenv>=1.0.0
+streamlit>=1.38.0
+pytest>=8.0.0
